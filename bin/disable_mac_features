@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+defaults write com.apple.dock showMissionControlGestureEnabled -bool false
+defaults write com.apple.dock showLaunchpadGestureEnabled -bool false
+killall Dock
